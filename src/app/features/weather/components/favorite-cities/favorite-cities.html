@@ -1,0 +1,14 @@
+@if (cities.length) {
+  <ul class="favorite-list">
+    @for (city of cities; track city.name + city.country) {
+      <li>
+        <button class="city-btn" (click)="select.emit(city)">
+          {{ city.name }}, {{ city.country }}
+        </button>
+        <button class="remove-btn" (click)="remove.emit(city)">✕</button>
+      </li>
+    }
+  </ul>
+} @else {
+  <p class="empty">No favorite cities yet — search for one above and add it.</p>
+}

@@ -1,0 +1,31 @@
+<div class="weather-page">
+  <app-search-bar (search)="onSearch($event)"></app-search-bar>
+
+  @if (loading()) {
+    <app-loading-spinner message="Fetching weather..."></app-loading-spinner>
+  }
+
+  @if (error()) {
+    <p class="status error">{{ error() }}</p>
+  }
+
+  @if (currentWeather(); as weather) {
+    <div class="weather-content">
+      <app-weather-card [weather]="weather"></app-weather-card>
+
+      <button class="fav-btn" (click)="toggleFavorite()">
+        {{ isFavorite() ? '★ Remove Favorite' : '☆ Add Favorite' }}
+      </button>
+
+      <app-weather-highlights [weather]="weather"></app-weather-highlights>
+      <app-forecast-card [days]="forecast()"></app-forecast-card>
+    </div>
+  }
+
+  <h3>Favorite Cities</h3>
+  <app-favorite-cities
+    [cities]="favoritesService.favorites()"
+    (select)="loadWeather($event)"
+    (remove)="removeFavorite($event)"
+  ></app-favorite-cities>
+</div>

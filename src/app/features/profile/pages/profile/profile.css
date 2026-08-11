@@ -1,0 +1,22 @@
+.profile-page {
+  max-width: 400px;
+}
+
+.profile-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #d32f2f;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #b71c1c;
+}

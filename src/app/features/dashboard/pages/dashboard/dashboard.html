@@ -1,0 +1,19 @@
+<div class="dashboard">
+  <h1>Welcome back, {{ auth.currentUser()?.name | capitalize }} 👋</h1>
+  <p>Here's a quick overview of what you can do.</p>
+
+  <div class="dashboard-cards">
+    <a routerLink="/weather" class="dash-card" appHighlight="#e3f2fd">
+      <h3>🌤️ Weather</h3>
+      <p>Search any city and check the forecast.</p>
+    </a>
+    <a routerLink="/favorites" class="dash-card" appHighlight="#fff8e1">
+      <h3>⭐ Favorites</h3>
+      <p>View weather for your saved cities.</p>
+    </a>
+    <a routerLink="/profile" class="dash-card" appHighlight="#f1f8e9">
+      <h3>👤 Profile</h3>
+      <p>Manage your account.</p>
+    </a>
+  </div>
+</div>

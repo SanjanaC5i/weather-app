@@ -1,0 +1,33 @@
+.favorites-page h2 {
+  margin-top: 0;
+}
+
+.empty {
+  color: #888;
+}
+
+.favorites-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.favorite-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.remove-btn {
+  border: 1px solid #d32f2f;
+  color: #d32f2f;
+  background: white;
+  padding: 6px 14px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #fdecea;
+}

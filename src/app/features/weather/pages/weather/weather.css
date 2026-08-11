@@ -1,0 +1,29 @@
+.weather-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.weather-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.fav-btn {
+  border: 1px solid #1976d2;
+  color: #1976d2;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.fav-btn:hover {
+  background: #eef3fc;
+}
+
+.status.error {
+  color: #d32f2f;
+}

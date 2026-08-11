@@ -1,0 +1,9 @@
+<nav class="navbar">
+  <span class="brand">🌦️ Weather App</span>
+  <div class="navbar-right">
+    @if (auth.currentUser(); as user) {
+      <span class="user">Hi, {{ user.name | capitalize }}</span>
+    }
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+</nav>

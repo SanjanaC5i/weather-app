@@ -1,0 +1,41 @@
+.favorite-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.favorite-list li {
+  display: flex;
+  align-items: center;
+  background: #eef3fc;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.city-btn {
+  border: none;
+  background: transparent;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.remove-btn {
+  border: none;
+  background: transparent;
+  padding: 8px 10px;
+  cursor: pointer;
+  color: #999;
+}
+
+.remove-btn:hover {
+  color: #d32f2f;
+}
+
+.empty {
+  color: #888;
+  font-size: 14px;
+}

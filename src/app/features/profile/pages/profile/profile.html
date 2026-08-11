@@ -1,0 +1,10 @@
+<div class="profile-page">
+  <h2>Profile</h2>
+
+  @if (auth.currentUser(); as user) {
+    <div class="profile-row"><strong>Name:</strong> {{ user.name }}</div>
+    <div class="profile-row"><strong>Email:</strong> {{ user.email }}</div>
+  }
+
+  <button class="logout-btn" (click)="logout()">Log out</button>
+</div>

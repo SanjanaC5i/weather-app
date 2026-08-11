@@ -1,0 +1,22 @@
+<div class="favorites-page">
+  <h2>Your Favorite Cities</h2>
+
+  @if (!favoritesService.favorites().length) {
+    <p class="empty">
+      You haven't added any favorite cities yet. Go to the Weather page to add some!
+    </p>
+  }
+
+  <div class="favorites-grid">
+    @for (city of favoritesService.favorites(); track key(city)) {
+      <div class="favorite-item">
+        @if (weatherByCity()[key(city)]; as weather) {
+          <app-weather-card [weather]="weather"></app-weather-card>
+        } @else {
+          <p class="loading-text">Loading {{ city.name }}...</p>
+        }
+        <button class="remove-btn" (click)="removeFavorite(city)">Remove</button>
+      </div>
+    }
+  </div>
+</div>

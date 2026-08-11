@@ -1,0 +1,25 @@
+<div class="temperature-page">
+  <h2>Celsius &rarr; Fahrenheit</h2>
+  <p class="subtitle">Enter a temperature in Celsius to convert it to Fahrenheit.</p>
+
+  <div class="converter-card">
+    <label for="celsius-input">Celsius (&deg;C)</label>
+    <input
+      id="celsius-input"
+      type="number"
+      name="celsius"
+      placeholder="e.g. 25"
+      [(ngModel)]="celsius"
+    />
+
+    @if (fahrenheit() !== null) {
+      <div class="result">
+        {{ celsius() }}&deg;C = <strong>{{ fahrenheit() | number: '1.0-2' }}&deg;F</strong>
+      </div>
+    } @else {
+      <p class="hint">Start typing a value above to see the result.</p>
+    }
+
+    <button type="button" class="reset-btn" (click)="reset()">Clear</button>
+  </div>
+</div>

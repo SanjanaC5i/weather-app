@@ -1,0 +1,12 @@
+<div class="forecast-card">
+  <h3>5-Day Forecast</h3>
+  <div class="forecast-list">
+    @for (day of days; track day.date) {
+      <div class="forecast-day">
+        <span class="date">{{ day.date | date: 'EEE' }}</span>
+        <span class="icon">{{ icon(day.weatherCode) }}</span>
+        <span class="temps">{{ day.maxTemp }}° / {{ day.minTemp }}°</span>
+      </div>
+    }
+  </div>
+</div>
